@@ -143,8 +143,8 @@ for(let i=0; i<50; i++) {
   G.stars.push({ x: rand(0, W), y: rand(0, 350), r: rand(0.5, 2), a: rand(0.3, 1), speed: rand(0.5, 2) });
 }
 
-const sealImg1 = new Image(); sealImg1.src = 'seal1.jpg'; sealImg1.onload = () => { G.img1Loaded = true; };
-const sealImg2 = new Image(); sealImg2.src = 'seal2.jpg'; sealImg2.onload = () => { G.img2Loaded = true; };
+const sealImg1 = new Image(); sealImg1.src = 'https://res.cloudinary.com/skp1glhw/image/upload/v1796659905/seal1.webp'; sealImg1.onload = () => { G.img1Loaded = true; };
+const sealImg2 = new Image(); sealImg2.src = 'https://res.cloudinary.com/skp1glhw/image/upload/v1796659909/seal2.webp'; sealImg2.onload = () => { G.img2Loaded = true; };
 
 function spawnParticle(p) { G.particles.push(Object.assign({ life: 1, maxLife: 1, vx: 0, vy: -60, size: 10, type: 'heart' }, p)); }
 function burstHearts(x, y, n = 6) {
